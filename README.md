@@ -2,6 +2,6 @@
 ##[무브마인드_문제와해결방법.pdf](https://github.com/user-attachments/files/35520536/_.pdf)
 ###[무브마인드_주요기능과활용기술.pdf](https://github.com/user-attachments/files/35520607/_.pdf)
 ####[무브마인드_앱실행방법.pdf](https://github.com/user-attachments/files/35520612/_.pdf)
-#####[무브마인드_두번째봄_계획서-1.pdf](https://github.com/user-attachments/files/35520621/_._.-1.pdf)
+#####[무브마인드_두번째봄_계획서-1.pdf](https://github.com/user-attachments/files/35520621/_._.-1.pdf)맑은 고딕
 ######[Uploading 두번째봄_발표_최종본.pptx…]()
 ####### 클로드
